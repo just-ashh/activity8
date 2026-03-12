@@ -49,9 +49,9 @@ public class Grade {
     public String toString(){
         return String.format("""
                 Subject: %s
-                Prelims: %f
-                Midtern: %f
-                Finals: %f    
+                Prelims: %.2f
+                Midterm: %.2f
+                Finals: %.2f
                 """, subject, prelims, midterm, finals);
     }
 

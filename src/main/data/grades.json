@@ -1,19 +1,20 @@
-[{
+[
+  {
     "subject": "Animation Design",
-    "prelims": 96,
-    "midterm": 93,
-    "finals": 97
-},
-{
+    "prelims": 96.8,
+    "midterm": 93.86,
+    "finals": 97.45
+  },
+  {
     "subject": "Motion Graphics",
-    "prelims": 92,
-    "midterm": 90,
-    "finals": 91
-},
-{
-    "subject": "WEBDEV",
-    "prelims": 90,
-    "midterm": 89,
-    "finals": 90
-}
+    "prelims": 92.23,
+    "midterm": 90.46,
+    "finals": 91.57
+  },
+  {
+    "subject": "Web Development",
+    "prelims": 85.6,
+    "midterm": 89.75,
+    "finals": 93.54
+  }
 ]
